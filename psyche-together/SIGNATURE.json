@@ -1,0 +1,10 @@
+{
+ "version": "21e362fc66e4",
+ "release": 89,
+ "hashes": {
+  "SKILL.md": "00870913f4bc847979f99e69c25ca231d2a1f9bf30f0c1bf2265934f17d2b1e6",
+  "bin/together.py": "a27eda066115dbccdeb36b2c788287e0434891c95d34f5d0a4ababd1860d5e6b",
+  "guide.json": "f89e41b1264c8cd76b1d267a7544c619145bf79eb6edd8516617a822d187d481"
+ },
+ "signature": "GlGqeoTLnC5obQp6KxPKe2Nq83h1iZcKpjAhiwK0wmrQI-V9fMtq8g6orTEFCGnUDVyOLWlYaMpaMsxeX9XHCw"
+}
