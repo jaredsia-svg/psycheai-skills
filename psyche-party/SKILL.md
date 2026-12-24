@@ -1,6 +1,6 @@
 ---
 name: "psyche-party"
-version: "a2910324e09c"
+version: "1d4e53ba3ccb"
 description: "Psyche Party, the party game that's about you: Muse writes questions about you from your own Instagram posts for a friend's Psyche Party, and picks your Psyche character for the finale. Trigger phrases: psyche party, join a psyche party, party questions."
 metadata: { "includeInPrompt": true }
 tagline: "The party game that's about you."

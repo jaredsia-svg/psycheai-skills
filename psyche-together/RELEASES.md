@@ -3,7 +3,7 @@
 Every release of the Psyche Together skill for Muse, newest first, with the SHA-256 of each of its files.
 An installed copy lives in `~/workspace/skills/psyche-together/`. To check yours, ask Muse:
 
-> Run sha256sum on SKILL.md, bin/together.py, guide.json in ~/workspace/skills/psyche-together, and compare them with app.psycheai.io/together/files
+> Run sha256sum on SKILL.md, bin/together.py, guide.json in ~/workspace/skills/psyche-together, and compare them with github.com/jaredsia-svg/psycheai-skills/blob/main/psyche-together/RELEASES.md
 
 All must match one row. The release number is in bin/together.py (`RELEASE = …`).
 
@@ -13,6 +13,7 @@ Releases are signed with Ed25519, with the same key as the PsycheAI skill. Its p
 
 | Release | Date | SKILL.md | bin/together.py | guide.json |
 |---|---|---|---|---|
+| 90 | 2026-12-23 | `00870913f4bc847979f99e69c25ca231d2a1f9bf30f0c1bf2265934f17d2b1e6` | `55f2ad80dd4815e8a6bb1098e8d55c5a6643ec38c2b03666b0c8ecfa627c8faf` | `f89e41b1264c8cd76b1d267a7544c619145bf79eb6edd8516617a822d187d481` |
 | 89 | 2026-12-23 | `00870913f4bc847979f99e69c25ca231d2a1f9bf30f0c1bf2265934f17d2b1e6` | `a27eda066115dbccdeb36b2c788287e0434891c95d34f5d0a4ababd1860d5e6b` | `f89e41b1264c8cd76b1d267a7544c619145bf79eb6edd8516617a822d187d481` |
 | 88 | 2026-11-21 | `00870913f4bc847979f99e69c25ca231d2a1f9bf30f0c1bf2265934f17d2b1e6` | `721cd9f182920cb28116e63ed0b76af486429dc6575a82a42961f39db45b7bc7` | `a34d8da4daf2fd6d1c831851bc181b5f4dacec89ebd1fbe13a21f55f39b9d090` |
 | 87 | 2026-11-21 | `00870913f4bc847979f99e69c25ca231d2a1f9bf30f0c1bf2265934f17d2b1e6` | `e40156bf8c6165dddc22d69b5b142baeee3f35660b0b434a6a98155024b727a4` | `3d192b7bdb4cefc04f38f5f60726acd05f801085fcbe2961abb4a8a86265e24c` |

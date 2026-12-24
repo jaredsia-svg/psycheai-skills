@@ -96,7 +96,7 @@ BASE = os.environ.get('PSYCHEAI_BASE', 'https://app.psycheai.io')
 PARTY_SITE = 'https://psycheai.io' if BASE == 'https://app.psycheai.io' else BASE
 # This release's number, set by tools/sign-skill.mjs and signed with the rest:
 # update never installs a release older than this one.
-RELEASE = 482
+RELEASE = 483
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 
@@ -901,7 +901,7 @@ def report_html(view, name='', when='', card_png=None, pages=None, doc_title=Non
     # The picture is embedded once, in the Overview; the full-screen view borrows it when opened.
     viewer = '<div class="viewer" id="viewer" role="dialog" aria-label="Your Psyche Card" hidden><img alt="Your Psyche Card"><span>Tap to close</span></div>' if card_png else ''
     foot = ('<footer><b>PsycheAI</b> · psycheai.io<br>' + ('A sample report for a fictional reader. Yours is made in your own Muse workspace, and PsycheAI keeps no copy of it.'
-            if sample else 'This file was made in your own Muse workspace. PsycheAI keeps no copy of your report.') + '</footer>')
+            if sample else 'This file was made in your own Muse workspace. PsycheAI keeps no copy of your report.<br><br>Single? Psyche Pair, our matchmaking, has its own site: psycheai.io/pair') + '</footer>')
     return ('<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">'
             '<title>' + _e(doc_title or title) + '</title><style>' + W_CSS + '</style></head><body><div class="wrap">' + banner + bar + ''.join(parts) + method + together + ''.join(v for v in after.values() if v)
             + '<button type="button" class="foldall" data-fold>Collapse all ▲</button>' + foot + '</div>' + viewer + '<script>' + W_JS + COPY_JS + '</script></body></html>')

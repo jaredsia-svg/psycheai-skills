@@ -48,7 +48,7 @@ from datetime import datetime
 
 BASE = os.environ.get('PSYCHEAI_BASE', 'https://app.psycheai.io')
 # This release's number, set by tools/sign-together.mjs and signed with the rest.
-RELEASE = 89
+RELEASE = 90
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 WORK = os.path.join(HERE, 'work')
 OUT = os.path.join(HERE, 'out')
@@ -234,6 +234,9 @@ def state():
 
 def save_state(s):
     write_private([STATE, STATE_KEPT], s)
+
+
+NOT_HERE = {'error': 'There\'s no Psyche Together here yet: start one ("Start Psyche Together") or join with a partner\'s link.'}
 
 
 def keys():
@@ -2153,8 +2156,10 @@ def my_instagram(s):
 
 
 def put_profile(s, answered):
-    my_instagram(s)
     k = keys()
+    if not k.get('code'):      # release 90: ended, or never started, so there's nobody to send it to
+        return dict(NOT_HERE)
+    my_instagram(s)
     e2e = {'profile': seal(shared_profile(s, answered), key_for('together-box', k['code']))}
     pic = None if s.get('picSent') else card_pic()
     if pic:
@@ -5100,6 +5105,8 @@ def main(argv):
         out = read_code(' '.join(rest))
     elif cmd == 'send':
         out = send('--no-chat' in rest)
+    elif cmd in ('chat-file', 'pick-thread', 'reset-chat') and not keys().get('code'):      # release 90: an old button, tapped after it ended
+        out = dict(NOT_HERE)
     elif cmd == 'chat-file':
         out = add_chat_file(rest)
     elif cmd == 'whatsapp':
